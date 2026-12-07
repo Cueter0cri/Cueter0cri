@@ -1,11 +1,12 @@
 
 # Hi, I'm Anna 👋
+### Open to remote QA opportunities.
 
 QA Engineer with commercial experience in mobile game testing, release validation and product quality.
 
 Currently exploring test automation, AI-assisted testing and QA tooling.
 
-Open to remote QA opportunities.
+
 
 ### Technical stack
 
