@@ -5,6 +5,8 @@ QA Engineer with commercial experience in mobile game testing, release validatio
 
 Currently exploring test automation, AI-assisted testing and QA tooling.
 
+Open to remote QA opportunities.
+
 ### Technical stack
 
 `Python` `JavaScript` `Postman` `ADB` `Airtest` `Git` `REST API` `JSON`
